@@ -10,7 +10,7 @@ No dia a dia: microsserviços em TypeScript (NestJS) e Kotlin, Kubernetes com Gi
 
 ## Projetos
 
-- [decisoes-tecnicas](https://github.com/augustoflorentino/decisoes-tecnicas): o porquê das decisões de arquitetura de dez sistemas em produção, em ADRs e análises de trade-off.
+- [decisoes-tecnicas](https://github.com/augustoflorentino/decisoes-tecnicas): o porquê das decisões de arquitetura de nove sistemas em produção, em ADRs e análises de trade-off.
 - [fwtriage](https://github.com/augustoflorentino/fwtriage): triagem de segurança de imagens de firmware, com a evidência de cada achado.
 - [aletheia](https://github.com/augustoflorentino/aletheia): computador de 32 bits simulado no nível de portas lógicas, em C, feito para ser quebrado porta a porta.
 - [padbridge](https://github.com/augustoflorentino/padbridge): transforma controles que os jogos não reconhecem em um controle virtual padrão, com vibração.
