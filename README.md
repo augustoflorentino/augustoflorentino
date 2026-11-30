@@ -19,7 +19,7 @@ No dia a dia: microsserviços em TypeScript (NestJS) e Kotlin, Kubernetes com Gi
 
 ## Contato
 
-[augustoflorentino.com](https://augustoflorentino.com) · [LinkedIn](https://www.linkedin.com/in/augustofl1/) · [contato@augustoflorentino.com](mailto:contato@augustoflorentino.com) · [ORCID](https://orcid.org/0009-0000-4966-9299)
+[augustoflorentino.com](https://augustoflorentino.com) · [LinkedIn](https://www.linkedin.com/in/augustoflorentino/) · [contato@augustoflorentino.com](mailto:contato@augustoflorentino.com) · [ORCID](https://orcid.org/0009-0000-4966-9299)
 
 ---
 
